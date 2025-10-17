@@ -1,0 +1,553 @@
+body {
+    margin: 0;
+    font-family: "Roboto", serif;;
+}
+
+.clear-fix {
+    clear: both;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+}
+/* start home code */
+
+.navbar {
+    background-color: #333;
+    position: fixed;
+    z-index: 99;
+    width: 100%;
+}
+
+.navbar h2 {
+    color: #ff305b;
+    font-size: 24px;
+    font-weight: 700;
+    float: left;
+}
+
+.navbar .list {
+    float: right;
+    padding-top: 10px;
+}
+
+.navbar ul li {
+    display: inline-block;
+    margin: 0px 15px;
+}
+
+.navbar ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 300;
+    transition: all 0.5s;
+}
+
+.navbar ul li a:hover {
+    color: #ff305b;
+}
+
+.home {
+    height: 100vh;
+    background-image: url(../images/header.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+}
+
+.home .layer {
+    background-color: rgba(2, 0, 0, 0.733);
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+}
+
+.home .home-content {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50% , -50%);
+    text-align: center;
+}
+
+.home-content h3 {
+    color: white;
+    margin: 0;
+    font-size: 24px;
+}
+.home-content h1 {
+    color: #ff305b;
+    margin: 0;
+    font-size: 70px;
+}
+
+.home .home-content h4 {
+    color: #fff;
+    font-size: x-large;
+    font-weight: 200;
+}
+
+/* end home code*/
+
+
+/* start about code*/
+
+.about{
+    padding: 60px 0px;
+}
+
+.about .about-image{
+    width: 30%;
+    float: left;
+    padding-left: 70px;
+}
+
+.about .border{
+    border: 8px solid #555;
+    border-radius: 5px;
+}
+
+.about .border img{
+    width: 100%;
+}
+
+.about .image{
+    position: relative;
+    top: 20px;
+    left: 20px;
+}
+
+.about .layer{
+    background-color: rgb(0, 0, 0, 0.6);
+    position: absolute;
+    top: 100%;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    transition: all 0.5s;
+}
+
+.about .layer i {
+    color: #fff;
+    padding-left: 60px;
+    transition: all 0.5s;
+}
+
+.about .layer i:hover {
+    color: #ff305b;
+}
+
+.about .image:hover .layer{
+    top: 0;
+}
+
+.about .about-content{
+    width: 50%;
+    float: right;
+}
+
+.about .about-content h4{
+    color: #333;
+    margin: 0;
+    font-size: 35px;
+    position: relative;
+}
+
+.about .about-content h4::before{
+    content:'';
+    width: 4px;
+    height: 25px;
+    background-color: #ff305b;
+    position: absolute;
+    left: -10px;
+    top: 8px;
+}
+
+.about-content {
+    width: 45%;
+    display: inline-block;
+    vertical-align: top;
+    padding: 50px 40px;
+}
+
+.about-content h4 {
+    font-size: 32px;
+}
+
+.aboutcontent p {
+    font-size: 16px;
+    color: #888;
+    line-height: 28px;
+}
+
+.data {
+    display: inline-block;
+}
+
+.about .details .btn{
+    background-color: #ff305b;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 15px 25px;
+    margin-right: 10px;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+
+.about .details button:hover{
+    background-color: #EC2403;
+}
+
+/* end about code*/
+
+
+
+/* start our services code */
+
+.services {
+    background-color: #f1f1f1;
+    padding: 60px 0px;
+}
+
+.title {
+    width: fit-content;
+    margin: auto;
+    position: relative;
+}
+.title h3 {
+    color: #333;
+    font-size: 40px;
+}
+
+.title::before {
+    content: '';
+    width: 70%;
+    height: 1px;
+    position: absolute;
+    background-color: #ff305b;
+    left: 15%;
+    bottom: -15%;
+}
+
+.title::after {
+    content: '';
+    width: 50%;
+    height: 10px;
+    position: absolute;
+    border-top: 1px solid #ff305b;
+    border-bottom: 1px solid #ff305b;
+    left: 25%;
+    bottom: -25%;
+}
+
+.services .service1 {
+    width: 23%;
+    display: inline-block;
+    padding-left: 15px;
+    transition: all 0.5s;
+    padding: 25px 0px;
+    text-align: center;
+}
+
+.services .service1 h3 {
+    text-align: center;
+}
+
+.services .service1 p {
+    text-align: center;
+    color: #888;
+}
+
+.services .service1:hover {
+    background-color: rgb(255, 255, 255, 1);
+    transition: all 0.5s;
+}
+
+.services .service1 i{
+    color: #ff305b;
+    text-align: center;
+    font-size: 30px;
+}
+
+
+
+/* end our services code*
+
+/* start portfolio code */
+
+.portfolio {
+    padding: 60px 0px;
+}
+
+.title {
+    margin: auto;
+    width: fit-content;
+}
+
+.title h3 {
+    color: #333;
+    font-size: 40px;
+}
+
+.portfolio ul li {
+    display: inline;
+    margin: 0px 20px;
+    color: #333;
+}
+
+.portfolio ul {
+    text-align: center;
+    padding-right: 50px;
+}
+
+.portfolio .cards {
+    padding-left: 50px;
+}
+
+.portfolio .card {
+    width: 30%;
+    position: relative;
+    display: inline-block;
+    margin: 10px 10px 10px 10px;
+}
+
+.portfolio .card img {
+    width: 100%;
+}
+
+.portfolio .layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.481);
+    opacity: 0;
+    transition: all .05s;
+}
+
+.portfolio .card:hover .layer {
+    opacity: 1;
+    transition: all 0.5s;
+}
+/* end portfolio code */
+
+/* start numbers code */
+
+.numbers {
+    background-color: #f1f1f1;
+    padding: 60px 0px;
+}
+
+.numbers .num {
+    display: inline-block;
+    width: 23%;
+    text-align: center;
+    padding-left: 10px;
+}
+
+.numbers .num i {
+    color: #ff305b;
+    font-size: x-large;
+}
+/* end numbers code */
+
+/* start feedback code */
+.feedback {
+    padding: 60px 0px;
+}
+
+.feedback .card {
+    width: 65%;
+    margin: auto;
+    background-color: #f1f1f1;
+    padding: 30px 40px;
+    margin-top: 50px;
+    position: relative;
+    border-radius: 10px;
+}
+
+.feedback .card .image {
+    width: 20%;
+    float: left;
+    position: relative;
+    z-index: 1000;
+}
+
+.feedback .card .image img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+}
+
+.feedback .card .content {
+    width: 80%;
+    float: left;
+}
+
+.feedback .card .content h3 {
+    font-size: 26px;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.feedback .card .content h5 {
+    font-size: 15px;
+    font-weight: 500;
+    color: #777;
+    margin: 0;
+}
+
+.feedback .card .content p {
+    color: #777;
+    font-style: italic;
+}
+
+.feedback .border {
+    position: absolute;
+    top: 0;
+    left: 0;
+    border: 100px solid;
+    border-color: #ff305b transparent transparent #ff305b;
+}
+
+.feedback .content i {
+    color: gold;
+}
+/* end feedback code */
+/* start our blog code */
+.our-blog {
+    padding: 60px 0px;
+    background-color: #f1f1f1;
+}
+
+.our-blog .blog {
+    display: inline-block;
+    width: fit-content;
+    width: 32%;
+    background-color: white;
+    margin: 6px;
+    position: relative;
+}
+
+.our-blog .blog img {
+    width: 100%;
+}
+
+.our-blog p {
+    font-size: 15px;
+    font-weight: 500;
+    color: #777;
+}
+
+.our-blog .blog .h:hover {
+    color: #ff305b;
+}
+
+.our-blog .blog .more:hover {
+    color: #ff305b;
+}
+
+.our-blog .blog .more {
+    width: fit-content;
+}
+
+.our-blog .blog .h {
+    width: fit-content;
+}
+
+/* end our blog code */
+/* start contact code */
+.contact {
+    padding: 60px 0px;
+}
+
+.contact form {
+    width: 65%;
+    margin: auto;
+}
+
+.contact input {
+    width: 100%;
+    height: 40px;
+    border: 1px solid #ccc;
+    padding: 6px 12px;
+    border-radius: 5px;
+}
+
+.contact .name {
+    width: 48%;
+    float: left;
+}
+
+.contact .email {
+    width: 48%;
+    float: right;
+
+}
+
+.contact .subject {
+    margin: 20px 0px;
+}
+
+.contact textarea {
+    width: 100%;
+    height: 80px;
+    border: 1px solid #ccc;
+    padding: 6px 12px;
+    border-radius: 5px;
+}
+
+.contact button {
+    background-color: #ff305b;
+    border: none;
+    border-radius: 2px;
+    color: white;
+    padding: 12px 20px;
+    margin-top: 20px;
+}
+
+input:hover {
+    border-color: #ff305b;
+}
+
+textarea:hover {
+    border-color: #ff305b;
+}
+/* end contact code */
+/* start final code */
+.final {
+    background-color: #333;
+    height: 200px;
+    position: relative;
+}
+.finalcontent {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50% , -50%);
+    text-align: center;
+    color: #f1f1f1;
+}
+
+.finalcontent .style {
+    color: #ff305b;
+}
+
+.final .finalcontent i {
+    color: #fff;
+    padding-left: 30px;
+    padding-right: 30px;
+    transition: all 0.5s;
+}
+
+.final .finalcontent i:hover {
+    color: #ff305b;
+}
+/* end final code */
